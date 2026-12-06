@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-30T16:05:40",
+  "last_updated": "2026-12-06T09:57:16",
   "html": {
     "https://web.archive.org/web/20240731221611if_/https://twitter.com/TauCeti_10700/status/1818772675776725020": {
       "status": "done"
@@ -1027,6 +1027,10 @@
     },
     "https://web.archive.org/web/20260122154132if_/https://twitter.com/TauCeti_10700/status/2014362803419910586": {
       "status": "done"
+    },
+    "https://web.archive.org/web/20251229180251if_/https://twitter.com/TauCeti_10700/status/2005701058115641777": {
+      "status": "done",
+      "last_updated": "2026-12-06T09:57:15"
     }
   },
   "images": {
